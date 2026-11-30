@@ -1,0 +1,124 @@
+body {
+    text-align: center;
+    margin: 0;
+    align-items: center;
+    font-family: 'Cinzel Decorative', sans-serif;
+    
+
+}
+
+#top-div {
+    background-image: url('./images/elbaph.webp');
+    background-size: 100% 100%;
+    background-position: center;
+    padding: 100px 0 250px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: background-image 0.3s ease;
+}
+
+#top-div:hover {
+    background-image: url("./images/giphy.gif");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.title {
+    background: #392416;
+    color: white;
+}
+
+.description1 {
+    background-color: #a65e25;
+    color: white;
+    white-space: pre-line;
+}
+
+
+#div2 {
+    background: #9ab4a1;
+    margin: 0;
+    color: #f5ebdd;
+    text-shadow: 1px 2px 3px rgba(69, 57, 77, 0.35);
+}
+
+.title2 {
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#middle-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#battle-div, #explore-div, #culture-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px;
+}
+
+h2, h3 {
+    font-weight: 900;
+}
+
+
+
+
+#battle-img, #explore-img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.culture-img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.exp {
+    margin-top: 50px;
+}
+
+.explore {
+    margin-bottom: 0;
+}
+
+#guide-div {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin: 30px auto;
+    width: 700px;
+    padding: 20px;
+    background-color: #c4b7cb;
+    color: #59483E;
+    border-bottom: 5px solid #e9dfed;
+    text-shadow: 1px 2px 3px rgba(255, 255, 255, 0.45);
+}
+
+.guide {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;;
+}
+
+
+
+
+#dorrybrogy-img {
+    width: 250px;
+}
+
+
+
+
+
+
